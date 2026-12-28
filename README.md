@@ -2,61 +2,37 @@
 
 **English** · [Русский](README_RU.md)
 
-Focus Blanket is a REAPER Lua toggle that adds a single full-screen “focus blanket” track to reduce visual noise while you listen.
+When you know where a cut is, it’s hard to hear it for the first time. Focus Blanket hides the waveforms in REAPER while you listen. Choose a still background, slow rain, rolling waves or a few drifting fireflies.
 
-<p align="center">
-  <img src="assets/ui.png" alt="Focus Blanket UI" width="400">
-</p>
+| Rain | Sea | Fireflies | Static |
+| :---: | :---: | :---: | :---: |
+| ![Rain](assets/rain.png) | ![Sea](assets/sea.png) | ![Fireflies](assets/fireflies.png) | ![Focus Blanket](assets/ui.png) |
+| [Download Lua](https://github.com/patch-34/focus-blanket/raw/refs/heads/main/Focus_Blanket_Rain.lua) | [Download Lua](https://github.com/patch-34/focus-blanket/raw/refs/heads/main/Focus_Blanket_Sea.lua) | [Download Lua](https://github.com/patch-34/focus-blanket/raw/refs/heads/main/Focus_Blanket_Fireflies.lua) | [Download Lua](https://github.com/patch-34/focus-blanket/raw/refs/heads/main/Focus_Blanket.lua) |
 
+[Watch the 30-second demo in REAPER](https://github.com/patch-34/focus-blanket/raw/refs/heads/main/assets/Focus_Blanket_REAPER.mp4) · 0:00 Rain · 0:10 Sea · 0:20 Fireflies
 
-## Overview
+## How to listen
 
-Focus Blanket is built for moments when you want to *listen more than look*. It temporarily replaces the busy arrange view with a calm, minimal visual layer: one tall track at the top and one long neutral-colored item spanning the project length.
+Run a script once to cover the arrange view. Run it again to return to the edit. Each version is a standalone action, so you can install just the one you like and assign it a shortcut.
 
-When you toggle it off, it removes the focus track and restores your previous selection and arrange-view time range.
+**Rain, Sea and Fireflies (0.2.0)** move silent media items on a single temporary track. The motion is independent of the audio. Starting another animated action switches scenes. The scripts temporarily dim the arrange background and cursors, hide the grid and restore the previous settings when closed. If playback has advanced, the view follows your listening position at the previous zoom level.
 
-**Key ideas:**
-- Reduce visual noise during playback
-- One-track full-screen visual “blanket”
-- Clean toggle workflow with restore
+**Static (1.0.0)** is the original script. It covers the project with one neutral item at least 30 seconds long. Turn it off before starting an animation, and vice versa.
 
----
-
-## Features
-
-- Toggle script (run once to enable, run again to disable)
-- Creates one top track named `U ^ ェ ^ U`
-- Track height expands to fill the arrange view (REAPER clamps to available space)
-- One long item spanning the project length (minimum 30s if the project is shorter)
-- Restores previous selection and arrange-view time range when disabled
-- No js_ReaScriptAPI required
-- macOS & Windows compatible
-
----
-
-## Who is it for?
-
-- Podcast editors
-- Dialogue editors
-- Post-production editors
-- Sound designers doing critical listening
-- Anyone who gets distracted by a busy timeline
-
----
+> Close Focus Blanket before editing, saving or rendering. The temporary track is part of the project while the script is active.
 
 ## Installation
 
-### ReaPack
+1. Download a Lua file above and place it in the `Scripts` folder under **Options → Show REAPER resource path in explorer/finder**.
+2. Go to **Actions → Show action list → New action → Load ReaScript** and select the file.
+3. Search for **Focus Blanket** in the action list. Select the version you installed and click **Run**.
 
-Import the [Patch34 ReaPack catalog](https://raw.githubusercontent.com/patch-34/patch34-reapack/main/index.xml) via **Extensions → ReaPack → Import repositories…** and install **Focus Blanket** in **Browse packages**.
+The animated scripts are for REAPER 7 and were tested in REAPER 7.86 on Linux. They require no extensions.
 
-### Manual installation
+### ReaPack · Static only
 
-Copy `Focus_Blanket.lua` to REAPER's `Scripts` directory and use **Actions → Show action list → New action → Load ReaScript**.
+Import the [patch34 catalog](https://raw.githubusercontent.com/patch-34/patch34-reapack/main/index.xml) via **Extensions → ReaPack → Import repositories…** and install **Focus Blanket** in **Browse packages**. Use the individual downloads above for the three animated versions.
 
+## License
 
-## License and credits
-
-Distributed under the [MIT License](LICENSE).
-
-Author: [Aleksei Vorobev / Patch34](https://github.com/patch-34).
+[MIT](LICENSE) · [Aleksei Vorobev / patch34](https://github.com/patch-34)
