@@ -2,14 +2,25 @@
 
 [English](README.md) · **Русский**
 
+<img align="left" src="assets/ui.png" alt="Focus Blanket" width="104">
+
 Когда видишь склейку на таймлайне, поневоле её ждёшь. Focus Blanket прячет волны в REAPER на время прослушивания. Можно оставить однотонный фон или смотреть, как медленно падают капли, катятся волны или загораются светлячки.
 
-| Rain | Sea | Fireflies | Static |
-| :---: | :---: | :---: | :---: |
-| ![Rain](assets/rain.png) | ![Sea](assets/sea.png) | ![Fireflies](assets/fireflies.png) | ![Focus Blanket](assets/ui.png) |
-| [Скачать Lua](https://github.com/patch-34/focus-blanket/raw/refs/heads/main/Focus_Blanket_Rain.lua) | [Скачать Lua](https://github.com/patch-34/focus-blanket/raw/refs/heads/main/Focus_Blanket_Sea.lua) | [Скачать Lua](https://github.com/patch-34/focus-blanket/raw/refs/heads/main/Focus_Blanket_Fireflies.lua) | [Скачать Lua](https://github.com/patch-34/focus-blanket/raw/refs/heads/main/Focus_Blanket.lua) |
+[**Скачать Static**](https://github.com/patch-34/focus-blanket/raw/refs/heads/main/Focus_Blanket.lua) · [Видео (30 с)](https://github.com/patch-34/focus-blanket/raw/refs/heads/main/assets/Focus_Blanket_REAPER.mp4)
 
-[Видео из REAPER · 30 секунд](https://github.com/patch-34/focus-blanket/raw/refs/heads/main/assets/Focus_Blanket_REAPER.mp4) · 0:00 Дождь · 0:10 Море · 0:20 Светлячки
+<br clear="left">
+
+**Rain** · [Скачать Lua](https://github.com/patch-34/focus-blanket/raw/refs/heads/main/Focus_Blanket_Rain.lua)
+
+![Дождь](assets/rain.webp)
+
+**Sea** · [Скачать Lua](https://github.com/patch-34/focus-blanket/raw/refs/heads/main/Focus_Blanket_Sea.lua)
+
+![Море](assets/sea.webp)
+
+**Fireflies** · [Скачать Lua](https://github.com/patch-34/focus-blanket/raw/refs/heads/main/Focus_Blanket_Fireflies.lua)
+
+![Светлячки](assets/fireflies.webp)
 
 ## Как пользоваться
 
@@ -23,7 +34,7 @@
 
 ## Установка
 
-1. Скачай нужный Lua-файл из таблицы. В REAPER открой **Options → Show REAPER resource path in explorer/finder** и положи файл в папку `Scripts`.
+1. Скачай нужный Lua-файл по одной из ссылок выше. В REAPER открой **Options → Show REAPER resource path in explorer/finder** и положи файл в папку `Scripts`.
 2. Открой **Actions → Show action list → New action → Load ReaScript** и выбери файл.
 3. Найди **Focus Blanket** в списке действий, выбери установленный вариант и нажми **Run**.
 
@@ -31,7 +42,7 @@
 
 ### ReaPack · Только статичный вариант
 
-Добавь [каталог patch34](https://raw.githubusercontent.com/patch-34/patch34-reapack/main/index.xml) через **Extensions → ReaPack → Import repositories…** и установи **Focus Blanket** в **Browse packages**. Три анимированных варианта можно скачать отдельно из таблицы выше.
+Добавь [каталог patch34](https://raw.githubusercontent.com/patch-34/patch34-reapack/main/index.xml) через **Extensions → ReaPack → Import repositories…** и установи **Focus Blanket** в **Browse packages**. Три анимированных варианта можно скачать по ссылкам над скриншотами.
 
 ## Лицензия
 

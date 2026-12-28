@@ -2,14 +2,25 @@
 
 **English** · [Русский](README_RU.md)
 
+<img align="left" src="assets/ui.png" alt="Focus Blanket" width="104">
+
 When you know where a cut is, it’s hard to hear it for the first time. Focus Blanket hides the waveforms in REAPER while you listen. Choose a still background, slow rain, rolling waves or a few drifting fireflies.
 
-| Rain | Sea | Fireflies | Static |
-| :---: | :---: | :---: | :---: |
-| ![Rain](assets/rain.png) | ![Sea](assets/sea.png) | ![Fireflies](assets/fireflies.png) | ![Focus Blanket](assets/ui.png) |
-| [Download Lua](https://github.com/patch-34/focus-blanket/raw/refs/heads/main/Focus_Blanket_Rain.lua) | [Download Lua](https://github.com/patch-34/focus-blanket/raw/refs/heads/main/Focus_Blanket_Sea.lua) | [Download Lua](https://github.com/patch-34/focus-blanket/raw/refs/heads/main/Focus_Blanket_Fireflies.lua) | [Download Lua](https://github.com/patch-34/focus-blanket/raw/refs/heads/main/Focus_Blanket.lua) |
+[**Download Static**](https://github.com/patch-34/focus-blanket/raw/refs/heads/main/Focus_Blanket.lua) · [Watch demo (30 s)](https://github.com/patch-34/focus-blanket/raw/refs/heads/main/assets/Focus_Blanket_REAPER.mp4)
 
-[Watch the 30-second demo in REAPER](https://github.com/patch-34/focus-blanket/raw/refs/heads/main/assets/Focus_Blanket_REAPER.mp4) · 0:00 Rain · 0:10 Sea · 0:20 Fireflies
+<br clear="left">
+
+**Rain** · [Download Lua](https://github.com/patch-34/focus-blanket/raw/refs/heads/main/Focus_Blanket_Rain.lua)
+
+![Rain](assets/rain.webp)
+
+**Sea** · [Download Lua](https://github.com/patch-34/focus-blanket/raw/refs/heads/main/Focus_Blanket_Sea.lua)
+
+![Sea](assets/sea.webp)
+
+**Fireflies** · [Download Lua](https://github.com/patch-34/focus-blanket/raw/refs/heads/main/Focus_Blanket_Fireflies.lua)
+
+![Fireflies](assets/fireflies.webp)
 
 ## How to listen
 
