@@ -34,15 +34,19 @@ Run a script once to cover the arrange view. Run it again to return to the edit.
 
 ## Installation
 
+### Manual installation
+
 1. Download a Lua file above and place it in the `Scripts` folder under **Options → Show REAPER resource path in explorer/finder**.
 2. Go to **Actions → Show action list → New action → Load ReaScript** and select the file.
 3. Search for **Focus Blanket** in the action list. Select the version you installed and click **Run**.
 
 The animated scripts are for REAPER 7 and were tested in REAPER 7.86 on Linux. They require no extensions.
 
-### ReaPack · Static only
+### ReaPack
 
-Import the [patch34 catalog](https://raw.githubusercontent.com/patch-34/patch34-reapack/main/index.xml) via **Extensions → ReaPack → Import repositories…** and install **Focus Blanket** in **Browse packages**. Use the individual downloads above for the three animated versions.
+1. If you already use the patch34 catalog, choose **Extensions → ReaPack → Synchronize packages**. Otherwise, go to **Extensions → ReaPack → Import repositories…** and paste `https://raw.githubusercontent.com/patch-34/patch34-reapack/main/index.xml`.
+2. In **Browse packages**, search for **Focus Blanket**. The original static package is still called **Focus Blanket**. The animations are listed separately as **Focus Blanket - Rain**, **Focus Blanket - Sea** and **Focus Blanket - Fireflies**.
+3. Select the packages you want to install and click **Apply**. You can keep your existing static installation.
 
 ## License
 

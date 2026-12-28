@@ -34,15 +34,19 @@
 
 ## Установка
 
+### Вручную
+
 1. Скачай нужный Lua-файл по одной из ссылок выше. В REAPER открой **Options → Show REAPER resource path in explorer/finder** и положи файл в папку `Scripts`.
 2. Открой **Actions → Show action list → New action → Load ReaScript** и выбери файл.
 3. Найди **Focus Blanket** в списке действий, выбери установленный вариант и нажми **Run**.
 
 Анимированные версии рассчитаны на REAPER 7. Проверены в REAPER 7.86 под Linux. Дополнительные расширения не нужны.
 
-### ReaPack · Только статичный вариант
+### ReaPack
 
-Добавь [каталог patch34](https://raw.githubusercontent.com/patch-34/patch34-reapack/main/index.xml) через **Extensions → ReaPack → Import repositories…** и установи **Focus Blanket** в **Browse packages**. Три анимированных варианта можно скачать по ссылкам над скриншотами.
+1. Если каталог patch34 уже добавлен, выполни **Extensions → ReaPack → Synchronize packages**. Для первого подключения выбери **Extensions → ReaPack → Import repositories…** и вставь адрес `https://raw.githubusercontent.com/patch-34/patch34-reapack/main/index.xml`.
+2. В **Browse packages** найди **Focus Blanket**. Исходный статичный вариант называется **Focus Blanket**. Анимации доступны отдельно под названиями **Focus Blanket - Rain**, **Focus Blanket - Sea** и **Focus Blanket - Fireflies**.
+3. Отметь нужные пакеты для установки и нажми **Apply**. Уже установленный статичный вариант можно оставить.
 
 ## Лицензия
 
